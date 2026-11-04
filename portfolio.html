@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LinpeiJPG - Portfolio</title>
     <link rel="stylesheet" href="cssFiles/root.css">
-    <link rel="stylesheet" href="cssFiles/portfolio.css">
+    <link rel="stylesheet" href="cssFiles/portfolio/portfolioRoot.css">
+    <link rel="stylesheet" href="cssFiles/portfolio/portfolio.css">
     <link rel="stylesheet" href="cssFiles/animation/animation.css">
     <link rel="stylesheet" href="cssFiles/HEADER_FOOTER/HEADER.css">
     <link rel="stylesheet" href="cssFiles/HEADER_FOOTER/FOOTER.css">
@@ -26,23 +27,39 @@
     </script>
 </head>
 <body>
-    <header id="header" data-page="portfolio"></header>
+    <header id="header"></header>
+
+    <div class="hero">
+        <div class="homeHeroWords">
+            <div id="icon" style="background-image: url('images/portfolioIcons/Portfolio.svg');"></div>
+            <h1>All Categories</h1>
+            <div class="spacer" style=" background: var(--portfolio);"></div>
+            <p>Explore All The Work I've Done Before And Past-Experiences By Categories.</p>
+        </div>
+    </div>
 
     <main>
-        <aside id="aside">
-            <div class="asideLeft">
+        <section class="categories">
+            <h1 class="categoriesTitle">Experience Portfolio →</h1>
 
+            <div class="categoriesCard">
+                <div class="categoriesMobileCard">
+                    <a href="PortfolioWebDevelopment.html" style="background-image: url('/images/webDevelopment.png'); background-size: cover;">Web Development</a>
+                </div>
+                <div class="categoriesMobileCard">
+                    <a href="PortfolioEventPhotography.html" style="background-image: url('/images/eventPhotography.jpg'); background-size: cover;">Photography</a>
+                </div>
+                <div class="categoriesMobileCard">
+                    <a href="PortfolioShortCinematic.html" style="background-image: url('/images/shortCinematic.jpg'); background-size: cover;">Short Cinematic</a>
+                </div>
+                <div class="categoriesMobileCard">
+                    <a href="PortfolioGraphicDesign.html" style="background-image: url('/images/graphicDesign.JPG'); background-size: cover;">Graphic Design</a>
+                </div>
             </div>
-
-            <div class="asideRight">
-
-            </div>
-        </aside>
+        </section>
     </main>
 
     <footer id="footer"></footer>
-
 </body>
     <script type="module" src="jsFiles/HEADER_FOOTER/HEADER_FOOTER.js"></script>
-    <script src="jsFiles/animation/animation.js"></script>
 </html>
