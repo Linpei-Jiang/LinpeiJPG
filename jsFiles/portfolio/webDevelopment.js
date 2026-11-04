@@ -8,7 +8,7 @@ fetch("https://opensheet.elk.sh/18qqmRSW7wCL0nvER4sQkkl391qQpT9_sEIqOs45XeLE/Por
         renderPagination(sorted);
     });
 
-const itemsPerPage = 5;
+const itemsPerPage = 9;
 let currentPage = 1;
 
 function renderPage(data, page) {

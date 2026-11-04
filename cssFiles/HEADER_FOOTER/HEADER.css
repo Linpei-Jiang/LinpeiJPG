@@ -9,7 +9,7 @@ html, body {overscroll-behavior: none; background: #f1f1f1;}
     margin-bottom: -15px;
 }
 .mobileWrapper p {
-    color: white;
+    color: var(--white);
     font-size: 20px;
     font-weight: bold;
     margin: auto;
@@ -30,14 +30,14 @@ header {
     align-items: center;
     width: 100%;
     height: 80px;
-    padding-left: 2%;
+    padding-left: 60px;
 }
 .logoSet:hover {cursor: pointer;}
 .icon {
     height: 80%;
 }
 .logoSet h2 {
-    color: white;
+    color: var(--white);
     margin-left: 10px;
 }
 
@@ -48,25 +48,25 @@ header {
 }
 
 header a, .active {text-decoration: none; font-size: 18px; font-weight: 450; color: #efefef; transition: 0.3s;}
-header a:hover {color: white; font-weight: bold;}
+header a:hover {color: var(--white); font-weight: bold;}
 
 .desktopNav {
     position: absolute;
-    right: 50px;
+    right: 60px;
     display: flex;
-    width: 30%;
+    width: auto;
     height: 100%;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
     transition: 0.3s;
 }
-.desktopNav li, .mobileNav li {list-style: none;}
+.desktopNav li, .mobileNav li {padding: 0 20px; list-style: none;}
 
 .dropDownSign {font-size: 8px; position: absolute; top: 41px; margin-left: 4px;}
 .dropdown {
     padding: 10px 0 ;
     background: var();
-    width: 250px;
+    width: auto;
     display: none;
     position: absolute;
     margin-left: -20px;
@@ -80,15 +80,10 @@ header a:hover {color: white; font-weight: bold;}
     pointer-events: auto;
     cursor: pointer;
 }
-.dropdown li a {
-    color: var(--white);
-}
-.dropdown li:hover a {color: var(--hover) !important}
+.dropdown li a {color: var(--white);}
+.dropdown li:hover a {color: var(--hover) !important; font-weight: 450 !important;}
 .active:hover .dropdown {display: block;}
-.active ul li a:hover {
-    display: flex;
-    width: 200px;
-}
+.active ul li a:hover {display: flex;}
 
 .menu:hover, .userArea:hover, .mobileUserArea:hover {cursor: pointer;}
 
@@ -127,7 +122,7 @@ header a:hover {color: white; font-weight: bold;}
     margin-left: 50px;
     display: block;
     padding: 14px 0;
-    color: white;
+    color: var(--white);
     font-size: 22px;
 }
 
@@ -143,6 +138,7 @@ header a:hover {color: white; font-weight: bold;}
 @media (max-width: 1000px) {
     .desktopNav {display: none;}
     .menu {display: flex;}
+    .logoSet {padding-left: 20px;}
     .logo,.logoChanged {margin-left: 20px;}
 
     .loginBtn {
@@ -165,7 +161,7 @@ header a:hover {color: white; font-weight: bold;}
     }
 }
 
-#header[data-page="home"] header {background: black; .PositionMain a {color: white; font-weight: bold;}}
-#header[data-page="portfolio"] header {position: fixed; .PositionPortfolio a {color: white; font-weight: bold;}}
-#header[data-page="blog"] header {position: fixed; .PositionBlog a {color: white; font-weight: bold;}}
-#header[data-page="contact"] header {position: fixed; .PositionContact a {color: white; font-weight: bold;}}
+#header[data-page="home"] header {background: black; .PositionMain a {color: var(--white); font-weight: bold;}}
+#header[data-page="portfolio"] header {position: fixed; .PositionPortfolio a {color: var(--white); font-weight: bold;}}
+#header[data-page="blog"] header {position: fixed; .PositionBlog a {color: var(--white); font-weight: bold;}}
+#header[data-page="contact"] header {position: fixed; .PositionContact a {color: var(--white); font-weight: bold;}}

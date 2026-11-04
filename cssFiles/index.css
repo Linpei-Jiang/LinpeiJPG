@@ -1,12 +1,12 @@
 /*HERO START*/
 .headerGap {display: none;}
 #HOME_HERO_WRAPPER {
-    height: calc(90vh - 100px);
+    height: calc(80vh - 100px);
     overflow: hidden;
 }
 @media (max-width: 1200px) {
     #HOME_HERO_WRAPPER {
-        height: calc(90vh - 150px);
+        height: calc(80vh - 150px);
     }
 }
 #HOME_HERO {
@@ -135,7 +135,7 @@ body.header-fixed .wrapper, body.header-fixed-mobile .wrapper {
     text-transform: uppercase;
 }
 .categoriesMobileCard a:hover {
-    border-radius: 100px;
+    border-radius: 50%;
 }
 /*@media (max-width: 800px) {.container {display: none;} .categories {display: flex; margin-top: 100px;}}*/
 /*@media (min-width: 800px) {.container {display: flex;} .categories {display: none;}}*/
@@ -147,13 +147,13 @@ body.header-fixed .wrapper, body.header-fixed-mobile .wrapper {
     width: 100%;
     text-align: center;
     position: absolute;
-    margin-top: 15px;
+    margin-top: 55px;
 }
 .containerCover {
     position: relative;
     width: 100%;
     height: 100%;
-    margin-top: 20px;
+    margin-top: 100px;
 }
 .video {
     position: absolute;

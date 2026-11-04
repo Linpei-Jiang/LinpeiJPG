@@ -46,6 +46,7 @@ p {padding-right: 60%;}
     background: white;
     position: relative;
     width: 100%;
+    height: auto;
     aspect-ratio: 1/1.1;
     border-radius: 10px;
     transition: 0.3s;
