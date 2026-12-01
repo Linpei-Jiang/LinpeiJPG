@@ -120,7 +120,6 @@ body.header-fixed .wrapper, body.header-fixed-mobile .wrapper {
 }
 .categoriesMobileCard a {
     aspect-ratio: 1/1;
-    background: black;
     border-radius: 2em;
 
     display: flex;
