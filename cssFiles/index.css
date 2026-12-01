@@ -132,6 +132,8 @@ body.header-fixed .wrapper, body.header-fixed-mobile .wrapper {
     font-size: 17px;
     transition: 0.3s;
     text-transform: uppercase;
+    background-size: cover;
+    background-position: center;
 }
 .categoriesMobileCard a:hover {
     border-radius: 50%;
