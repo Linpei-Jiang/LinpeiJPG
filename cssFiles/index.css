@@ -135,11 +135,12 @@ body.header-fixed .wrapper, body.header-fixed-mobile .wrapper {
     background-size: cover;
     background-position: center;
 }
-.categoriesMobileCard a:hover {
-    border-radius: 50%;
-}
-/*@media (max-width: 800px) {.container {display: none;} .categories {display: flex; margin-top: 100px;}}*/
-/*@media (min-width: 800px) {.container {display: flex;} .categories {display: none;}}*/
+.categoriesMobileCard a:hover {border-radius: 50%;}
+#portfolioWebDevelopment {background-image: url('https://pub-5960f80e5c2048d59ac70685dbf8e8f4.r2.dev/webDevelopment.png');}
+#portfolioEventPhotography {background-image: url('https://pub-5960f80e5c2048d59ac70685dbf8e8f4.r2.dev/eventPhotography.jpg');}
+#portfolioShortCinematic {background-image: url('https://pub-5960f80e5c2048d59ac70685dbf8e8f4.r2.dev/shortFilm.jpg');}
+#portfolioGraphicDesign {background-image: url('https://pub-5960f80e5c2048d59ac70685dbf8e8f4.r2.dev/graphicDesign.JPG');}
+
 @media (max-width: 600px) {.categoriesCard {grid-template-columns: 49% 49%;}}
 /*HORIZONTAL SLIDER END*/
 
