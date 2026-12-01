@@ -295,10 +295,11 @@ body.header-fixed .wrapper, body.header-fixed-mobile .wrapper {
     justify-content: center;
     width: 100%;
     margin-top: -1.5rem;
-    height: 300px;
+    height: 345px;
     gap: 2rem;
 }
 .aboutLeft, .aboutRight {
+    margin-top: 30px;
     width: 40%;
     height: 100%;
 }
@@ -306,9 +307,9 @@ body.header-fixed .wrapper, body.header-fixed-mobile .wrapper {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    gap: 50px;
 }
 .aboutRight p {font-size: clamp(15px, 2vw, 16px); color: var(--white); margin-top: 15px;}
-.ourMission {margin-top: 20px;}
 .aboutRightBtn {
     text-transform: uppercase;
     text-align: center;

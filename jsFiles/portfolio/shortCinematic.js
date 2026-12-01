@@ -1,4 +1,4 @@
-const itemsPerPage = 9;
+const itemsPerPage = 12;
 let currentPage = 1;
 
 fetch("https://opensheet.elk.sh/18qqmRSW7wCL0nvER4sQkkl391qQpT9_sEIqOs45XeLE/Portfolio%20Short%20Cinematic")

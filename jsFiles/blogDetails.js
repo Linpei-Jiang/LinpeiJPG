@@ -7,7 +7,7 @@ function slugify(text) {
 const params = new URLSearchParams(window.location.search);
 const slug = params.get("title");
 
-fetch("https://opensheet.elk.sh/18qqmRSW7wCL0nvER4sQkkl391qQpT9_sEIqOs45XeLE/Blogs")
+fetch("https://opensheet.elk.sh/18qqmRSW7wCL0nvER4sQkkl391qQpT9_sEIqOs45XeLE/China%20Trip%20Blogs")
     .then(res => res.json())
     .then(data => {
         const item = data.find(n => slugify(n.title) === slug);
