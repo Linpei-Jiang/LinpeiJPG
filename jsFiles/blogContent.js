@@ -1,4 +1,4 @@
-fetch("https://opensheet.elk.sh/18qqmRSW7wCL0nvER4sQkkl391qQpT9_sEIqOs45XeLE/China%20Trip%20Blogs")
+fetch("https://opensheet.elk.sh/18qqmRSW7wCL0nvER4sQkkl391qQpT9_sEIqOs45XeLE/Blogs")
     .then(res => res.json())
     .then(data => {
         const sorted = data.sort((a, b) => Date.parse(b.date) - Date.parse(a.date));
